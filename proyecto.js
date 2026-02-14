@@ -17,13 +17,6 @@ var hijos_recargo = 0.2; // 20%
 var propiedad_recargo = 0.35; // 35%
 var sueldo_recargo = 0.05; // 5%
 
-//Recargo
-var recargo = 0;
-var recargo_total = 0;
-
-//Precio final
-var precio_final = 0;
-
 // loop principal
 
 while (
@@ -31,6 +24,13 @@ while (
     "Presione 'Enter' si desea ingresar una nueva cotización o escriba 'Salir' si desea terminar el programa",
   ).toLowerCase() != "salir"
 ) {
+  //Recargo
+  var recargo = 0;
+  var recargo_total = 0;
+
+  //Precio final
+  var precio_final = 0;
+
   //Mensajes de alerta para ingresar datos
   var nombre = prompt("Ingrese su nombre, por favor");
   var edad = prompt("¿Cuantos años tiene? Ingrese solamente números ");
