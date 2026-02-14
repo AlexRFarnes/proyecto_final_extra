@@ -1,0 +1,46 @@
+Algoritmo
+
+1. Definir las constantes de precio y recargos con su valores.
+2. Repetir preguntar al usuario si desea ingresar una nueva cotizacion mientras su respuesta sea distinta de "Salir".
+3. Inicializar el recargo, recargo total y precio total con 0 para cada nueva cotizacion.
+4. Solicitar al cliente su nombre y edad.
+5. Preguntar por estado civil.
+    - Si el cliente esta casado preguntar por la edad del conyuge
+6. Convertir edad del cliente a número.
+    - Si el cliente esta casado convertir edad del conyuge.
+7. Preguntar al cliente si tiene hijos.
+    - Si el cliente tiene hijos preguntar la cantidad.
+    - Convertir la cantidad de hijos a número.
+8. Preguntar al cliente por el numero de propiedades.
+    - Convertir la cantidad de propiedades a número.
+9. Preguntar al cliente por su sueldo.
+    - Convertir el sueldo a número.
+10. Calcular el recargo por edad.
+11. Calcular el recargo por edad del conyuge si está casado.
+12. Calcular el recargo por hijos.
+13. Calcular el recargo por propiedades si es mayor que 0.
+14. Calcular el recargo por salario.
+15. Calcular el precio final.
+16. Mostrar el nombre del cliente, el recargo total y el precio final de la cotización.
+
+
+
+
+
+
+
+
+
+
+
+  5. CÁLCULO DEL PRECIO FINAL:
+        precio_final = precio_base + recargo_total
+
+  6. SALIDA (mostrar al usuario):
+        - "Para el asegurado [nombre]"
+        - "El recargo total será de: [recargo_total]"
+        - "El precio será de: [precio_final]"
+
+  7. Volver al paso 1 (siguiente cotización o salir)
+
+FIN
