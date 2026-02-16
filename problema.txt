@@ -1,0 +1,5 @@
+Descripcion del problema
+
+La empresa de seguros TK-U, con sede en la ciudad de Jedha, necesita procesar muchas cotizaciones cada día para atender a sus posibles clientes o asegurados. En la actualidad, el proceso se hace de forma manual. Los agentes calculan y preparan cada cotización a mano. 
+Esto tiene dos consecuencias negativas: primero, se invierte mucho tiempo en cada cotización y, segundo, como resultado solo se logran elaborar como máximo unas 50 cotizaciones al día. Ese retraso en la entrega de las cotizaciones está generando un atraso importante en el servicio y hace que la empresa pueda estar perdiendo una cantidad considerable de clientes potenciales que no reciben su cotización a tiempo o que buscan respuestas más rápidas en otras aseguradoras.
+Ante esta situación, se requiere desarrollar un Cotizador automático que permita a la empresa TK-U agilizar el proceso. De esta manera, las cotizaciones se puedan generar de forma automática y se puede reducir el tiempo y el límite actual de 50 cotizaciones diarias.
