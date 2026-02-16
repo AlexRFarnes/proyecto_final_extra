@@ -9,7 +9,8 @@ El siguiente programa permite automatizar el cálculo de los recargos de una cot
 - número de hijos, si aplica
 - número de propiedades, si aplica
 - sueldo
-  Adicionalmente, permite ingresar multiples clientes de manera consecutiva sin necesidad de abrir el programa de nuevo después de terminar con un cliente y continúa así hasta que el usuario ingrese la palabra "Salir" para terminar el programa.
+
+Adicionalmente, permite ingresar multiples clientes de manera consecutiva sin necesidad de abrir el programa de nuevo después de terminar con un cliente y continúa así hasta que el usuario ingrese la palabra "Salir" para terminar el programa.
 
 ## Partes del problema a considerar
 
